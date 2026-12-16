@@ -1,0 +1,793 @@
+<!DOCTYPE html>
+<html lang="es-CL">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0B1F3A" />
+
+  <title>Accelerator — Diseño web y tiendas online para negocios en Chile</title>
+  <meta name="description" content="Diseñamos páginas web y tiendas online rápidas y automatizadas para negocios de servicios y emprendedores en Chile. Agenda 24/7, pedidos a WhatsApp y pago con tarjeta, sin arriendos mensuales de plataformas ni comisiones por venta." />
+
+  <meta property="og:title" content="Accelerator — Desarrollo e Infraestructura Digital" />
+  <meta property="og:description" content="Webs y tiendas online que venden por ti. Sin arriendos mensuales de plataformas ni comisiones por venta." />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="es_CL" />
+  <meta property="og:image" content="/images/og-image.png" />
+
+  <link rel="icon" type="image/png" href="/images/favicon.png" />
+  <link rel="apple-touch-icon" href="/images/favicon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+
+  <!-- ================= OFERTA ================= -->
+  <a href="#planes" class="promo-bar">
+    <span class="promo-tag">Lanzamiento</span>
+    <span>Todos los planes con <strong>40% de descuento</strong></span>
+    <span class="promo-link">Ver precios →</span>
+  </a>
+
+  <!-- ================= NAV ================= -->
+  <header class="nav" id="nav">
+    <div class="container nav-inner">
+      <a href="#inicio" class="brand" aria-label="Accelerator, ir al inicio">
+        <img src="/images/logo-accelerator.png" alt="Accelerator — Desarrollo e Infraestructura Digital" width="1093" height="322" />
+      </a>
+      <nav class="nav-links" id="navLinks" aria-label="Navegación principal">
+        <a href="#servicios">Servicios</a>
+        <a href="#trabajos">Trabajos</a>
+        <a href="#planes">Planes</a>
+        <a href="#preguntas">Preguntas</a>
+        <a href="#contacto">Contacto</a>
+        <a href="#" class="btn btn-sm btn-accent" data-wa="Hola Accelerator, quiero cotizar una web para mi negocio.">Cotizar por WhatsApp</a>
+      </nav>
+      <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="navLinks">
+        <span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- ================= HERO ================= -->
+    <section class="hero" id="inicio">
+      <div class="hero-bg" aria-hidden="true">
+        <div class="hero-grid"></div>
+        <div class="hero-glow"></div>
+      </div>
+
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <a href="#planes" class="badge"><span class="badge-dot"></span>Oferta de lanzamiento: 40% de descuento en todos los planes</a>
+          <h1>Tu negocio<br><span class="grad">vendiendo las 24 horas.</span></h1>
+          <p class="hero-sub">
+            Diseñamos páginas web y tiendas online para negocios de servicios y emprendedores.
+            Tus clientes te encuentran en Google, agendan o compran solos, y el pedido te llega ordenado a WhatsApp.
+            Sin arriendos mensuales de plataformas ni comisiones por venta.
+          </p>
+          <div class="hero-cta">
+            <a href="#" class="btn btn-accent btn-lg" data-wa="Hola Accelerator, quiero ver cómo se vería la web de mi negocio.">
+              Quiero ver mi web
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+            <a href="#planes" class="btn btn-ghost btn-lg">Ver planes y precios</a>
+          </div>
+          <ul class="hero-points">
+            <li>Lista en días</li>
+          </ul>
+        </div>
+
+        <!-- Visual: navegador + celular con pedido en WhatsApp -->
+        <div class="hero-visual" aria-hidden="true">
+          <div class="browser">
+            <div class="browser-bar">
+              <span></span><span></span><span></span>
+              <div class="browser-url">tunegocio.cl</div>
+            </div>
+            <div class="browser-body">
+              <div class="mini-nav"><i class="mini-logo"></i><i class="mini-links"></i><i class="mini-cta"></i></div>
+              <div class="mini-hero">
+                <div>
+                  <i class="mini-h w80"></i>
+                  <i class="mini-h w55"></i>
+                  <i class="mini-p w70"></i>
+                  <span class="mini-btn">Agenda tu hora</span>
+                </div>
+                <div class="mini-cal">
+                  <div class="mini-cal-head">Diciembre</div>
+                  <div class="mini-cal-grid">
+                    <i></i><i></i><i class="on"></i><i></i><i></i>
+                    <i></i><i class="on"></i><i></i><i class="sel"></i><i></i>
+                    <i></i><i></i><i class="on"></i><i></i><i></i>
+                  </div>
+                  <div class="mini-slots"><i>10:30</i><i class="sel">12:00</i><i>16:00</i></div>
+                </div>
+              </div>
+              <div class="mini-cards"><i></i><i></i><i></i></div>
+            </div>
+          </div>
+
+          <div class="phone">
+            <div class="phone-screen">
+              <div class="wa-head">
+                <span class="wa-avatar">TN</span>
+                <div><strong>Tu Negocio</strong><small>en línea</small></div>
+              </div>
+              <div class="wa-chat">
+                <div class="bubble in">
+                  <b>Nuevo pedido desde la web 🛒</b>
+                  2 × Producto A — $29.980<br>
+                  1 × Producto B — $14.990<br>
+                  <b>Total: $44.970</b>
+                  <span class="time">12:04</span>
+                </div>
+                <div class="bubble out">¡Recibido! Te confirmo el despacho 🙌<span class="time">12:05 ✓✓</span></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="float-card fc-1"><span class="fc-icon">24/7</span><div><strong>Agenda automática</strong><small>Reservas sin contestar a mano</small></div></div>
+          <div class="float-card fc-2"><span class="fc-icon"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg></span><div><strong>Apareces en Google</strong><small>Te encuentran cuando te buscan</small></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= BENEFICIOS ================= -->
+    <section class="strip" aria-label="Beneficios">
+      <div class="container strip-inner">
+        <div class="strip-item">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg>
+          <div><strong>Apareces en Google</strong><span>Conectada a tu ficha de Maps</span></div>
+        </div>
+        <div class="strip-item">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></svg>
+          <div><strong>Carga en segundos</strong><span>Código liviano, sin plantillas pesadas</span></div>
+        </div>
+        <div class="strip-item">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>
+          <div><strong>Imagen profesional</strong><span>Dominio .cl y correo propio</span></div>
+        </div>
+        <div class="strip-item">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l8 4v6c0 5-3.5 8.5-8 10-4.5-1.5-8-5-8-10V6z"/><path d="M9 12l2 2 4-4"/></svg>
+          <div><strong>Sin arriendos</strong><span>La web es tuya, no de una plataforma</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= SERVICIOS ================= -->
+    <section class="section" id="para-quien">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Para quién</span>
+          <h2>Una web pensada para hacer crecer tu negocio</h2>
+          <p>No todos los negocios venden igual. Partimos con una pregunta simple: ¿tus clientes te reservan una hora o te compran un producto?</p>
+        </div>
+
+        <div class="paths">
+          <article class="path">
+            <div class="path-head">
+              <div class="icon-box">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="17" rx="2"/><path d="M16 2v4M8 2v4M3 10h18M8 15l2.5 2.5L16 13"/></svg>
+              </div>
+              <div>
+                <span class="path-tag">Si te reservan una hora</span>
+                <h3>Negocios de servicios</h3>
+              </div>
+            </div>
+            <p>Para quienes atienden clientes con hora o cotización. Tu web responde, muestra tus servicios y llena tu agenda mientras tú trabajas.</p>
+            <ul class="check-list">
+              <li>Agenda de horas disponible 24/7</li>
+              <li>Servicios con precios de referencia</li>
+              <li>Cotización que llega ordenada a tu WhatsApp</li>
+              <li>Ubicación en mapa y conexión con tu ficha de Google</li>
+            </ul>
+            <div class="path-foot">
+              <span>Planes sugeridos: <strong>Landing Express</strong> o <strong>Web Corporativa</strong></span>
+              <a href="#" class="btn btn-navy" data-wa="Hola Accelerator, tengo un negocio de servicios y quiero ver cómo se vería mi web.">Ver mi demo</a>
+            </div>
+          </article>
+
+          <article class="path">
+            <div class="path-head">
+              <div class="icon-box">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4zM3 6h18M16 10a4 4 0 0 1-8 0"/></svg>
+              </div>
+              <div>
+                <span class="path-tag">Si te compran un producto</span>
+                <h3>Emprendedores</h3>
+              </div>
+            </div>
+            <p>Para quienes venden productos y hoy responden "¿precio?" uno por uno. Tu catálogo muestra todo y el pedido te llega listo.</p>
+            <ul class="check-list">
+              <li>Catálogo con fotos, precios y carrito</li>
+              <li>Pedido calculado y enviado a tu WhatsApp</li>
+              <li>Opción de cobrar con tarjeta (Webpay o Mercado Pago)</li>
+              <li>Sin comisiones por cada venta</li>
+            </ul>
+            <div class="path-foot">
+              <span>Planes sugeridos: <strong>Landing Tienda</strong> o <strong>E-commerce Full</strong></span>
+              <a href="#" class="btn btn-navy" data-wa="Hola Accelerator, tengo un emprendimiento y quiero ver cómo se vería mi tienda online.">Ver mi demo</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= ANTES / DESPUÉS ================= -->
+    <section class="section section-soft" id="por-que">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Por qué Accelerator</span>
+          <h2>Deja de responder “¿precio?” todo el día</h2>
+          <p>La diferencia entre perder clientes por no contestar a tiempo y recibirlos ordenados, a cualquier hora.</p>
+        </div>
+
+        <div class="ba">
+          <article class="ba-card ba-before">
+            <div class="ba-label"><span class="ba-dot"></span>Hoy, sin web propia</div>
+            <div class="chat chat-before" aria-hidden="true">
+              <div class="msg">Hola, ¿precio? <span>22:47</span></div>
+              <div class="msg">¿Tienen hora para mañana? <span>23:10</span></div>
+              <div class="msg">¿Hacen envíos? <span>23:31</span></div>
+              <div class="msg">Holaaa?? <span>23:58</span></div>
+              <div class="chat-note">4 mensajes sin responder</div>
+            </div>
+            <ul class="x-list">
+              <li>Respondes precios y horarios a mano, a cualquier hora</li>
+              <li>Si no contestas rápido, el cliente le escribe a otro</li>
+              <li>Quien te busca en Google no te encuentra</li>
+              <li>Las plataformas te cobran arriendo mensual o comisión</li>
+            </ul>
+          </article>
+
+          <div class="ba-arrow" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </div>
+
+          <article class="ba-card ba-after">
+            <div class="ba-label"><span class="ba-dot"></span>Con tu web Accelerator</div>
+            <div class="chat chat-after" aria-hidden="true">
+              <div class="msg msg-order">
+                <b>Nueva reserva desde tu web 📅</b>
+                Servicio: el que eligió el cliente<br>
+                Día: jueves 18 · 12:00<br>
+                Nombre y teléfono incluidos
+                <span>09:15</span>
+              </div>
+              <div class="msg msg-order">
+                <b>Nuevo pedido desde tu web 🛒</b>
+                3 productos · Total calculado<br>
+                Datos de despacho incluidos
+                <span>09:42</span>
+              </div>
+              <div class="chat-note">Llegan completos, listos para confirmar</div>
+            </div>
+            <ul class="check-list">
+              <li>Tu web muestra precios y horarios por ti</li>
+              <li>Reservas y pedidos llegan completos a tu WhatsApp</li>
+              <li>Apareces cuando te buscan en Google</li>
+              <li>Sin arriendos mensuales ni comisiones por venta</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= SERVICIOS EN DETALLE ================= -->
+    <section class="section section-dark svc-section" id="servicios">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow eyebrow-dark">Nuestros servicios</span>
+          <h2>Todo lo que hacemos, explicado en simple</h2>
+          <p>Elige un servicio para ver para quién es, qué incluye y cómo lo vive tu cliente.</p>
+        </div>
+        <div class="svc">
+          <div class="svc-tabs" role="tablist" aria-label="Servicios">
+            <button class="svc-tab active" role="tab" id="tab-landing" aria-controls="svc-landing" aria-selected="true">
+              <strong>Landing Express</strong><span>Tu vitrina en Google</span>
+            </button>
+            <button class="svc-tab" role="tab" id="tab-tienda" aria-controls="svc-tienda" aria-selected="false">
+              <strong>Landing Tienda</strong><span>Catálogo con pedidos a WhatsApp</span>
+            </button>
+            <button class="svc-tab" role="tab" id="tab-corporativa" aria-controls="svc-corporativa" aria-selected="false">
+              <strong>Web Corporativa</strong><span>Agenda automática 24/7</span>
+            </button>
+            <button class="svc-tab" role="tab" id="tab-ecommerce" aria-controls="svc-ecommerce" aria-selected="false">
+              <strong>E-commerce Full</strong><span>Tienda online que cobra sola</span>
+            </button>
+            <button class="svc-tab" role="tab" id="tab-redes" aria-controls="svc-redes" aria-selected="false">
+              <strong>Gestión de redes</strong><span>Social Media Manager</span>
+            </button>
+            <button class="svc-tab" role="tab" id="tab-mantencion" aria-controls="svc-mantencion" aria-selected="false">
+              <strong>Mantención mensual</strong><span>Tu web siempre al día</span>
+            </button>
+          </div>
+          <div class="svc-panels">
+            <div class="svc-panel" id="svc-landing" role="tabpanel" aria-labelledby="tab-landing">
+              <span class="svc-kicker">Ideal para empezar</span>
+              <h3>Landing Express</h3>
+              <p class="svc-lead">Una página rápida y profesional, enfocada en que quien te encuentra te contacte. Es el paso más simple para dejar de depender solo de redes sociales.</p>
+              <div class="svc-cols">
+                <div>
+                  <h4>Para quién es</h4>
+                  <p>Negocios que hoy solo tienen Instagram o una ficha en Google Maps, y quieren verse profesionales y recibir contactos desde Google.</p>
+                  <h4>Qué incluye</h4>
+                  <ul class="check-list"><li>Página de una sección pensada para convertir visitas en contactos</li><li>Tus servicios, horarios y ubicación en mapa</li><li>Botón de WhatsApp con mensaje ya escrito</li><li>Diseño pensado primero para celular</li><li>Conexión con tu ficha de Google</li></ul>
+                </div>
+                <div class="svc-flow-box">
+                  <h4>Cómo lo vive tu cliente</h4>
+                  <ol class="svc-flow"><li><span>1</span>Te busca en Google o llega desde tu Instagram</li><li><span>2</span>Ve tus servicios, horarios y cómo llegar</li><li><span>3</span>Te escribe a WhatsApp con un solo toque</li></ol>
+                </div>
+              </div>
+              <div class="svc-foot">
+                <div class="svc-price"><span class="svc-price-label">Precio de lanzamiento</span><span class="svc-price-row"><s>$220.000</s><strong>$132.000</strong><span class="off">-40%</span></span></div>
+                <a href="#" class="btn btn-accent" data-wa="Hola Accelerator, quiero saber más de la Landing Express.">Me interesa este servicio</a>
+              </div>
+            </div>
+            <div class="svc-panel" id="svc-tienda" role="tabpanel" aria-labelledby="tab-tienda" hidden>
+              <span class="svc-kicker">Para vender productos</span>
+              <h3>Landing Tienda</h3>
+              <p class="svc-lead">Tu catálogo online con carrito: el cliente arma su pedido, la web calcula el total y te lo envía ordenado a WhatsApp. Sin comisiones por venta.</p>
+              <div class="svc-cols">
+                <div>
+                  <h4>Para quién es</h4>
+                  <p>Emprendedores que hoy venden por Instagram o WhatsApp y pierden tiempo respondiendo precios y armando pedidos a mano.</p>
+                  <h4>Qué incluye</h4>
+                  <ul class="check-list"><li>Todo lo de la Landing Express</li><li>Catálogo de productos con fotos y precios</li><li>Carrito que calcula el total automáticamente</li><li>Pedido estructurado directo a tu WhatsApp</li><li>Sin comisiones por cada venta</li></ul>
+                </div>
+                <div class="svc-flow-box">
+                  <h4>Cómo lo vive tu cliente</h4>
+                  <ol class="svc-flow"><li><span>1</span>Revisa tu catálogo con fotos y precios</li><li><span>2</span>Agrega productos y ve el total al instante</li><li><span>3</span>Te envía el pedido completo por WhatsApp</li></ol>
+                </div>
+              </div>
+              <div class="svc-foot">
+                <div class="svc-price"><span class="svc-price-label">Precio de lanzamiento</span><span class="svc-price-row"><s>$350.000</s><strong>$210.000</strong><span class="off">-40%</span></span></div>
+                <a href="#" class="btn btn-accent" data-wa="Hola Accelerator, quiero saber más de la Landing Tienda.">Me interesa este servicio</a>
+              </div>
+            </div>
+            <div class="svc-panel" id="svc-corporativa" role="tabpanel" aria-labelledby="tab-corporativa" hidden>
+              <span class="svc-kicker">El más elegido</span>
+              <h3>Web Corporativa</h3>
+              <p class="svc-lead">Un sitio completo de varias secciones, con agendamiento de horas que funciona solo, formularios inteligentes y correos con el nombre de tu negocio.</p>
+              <div class="svc-cols">
+                <div>
+                  <h4>Para quién es</h4>
+                  <p>Negocios de servicios consolidados que atienden con hora y quieren dejar de coordinar reservas por teléfono o mensajes.</p>
+                  <h4>Qué incluye</h4>
+                  <ul class="check-list"><li>Sitio completo con varias secciones</li><li>Agendamiento de horas disponible 24/7</li><li>Formularios inteligentes que te llegan ordenados</li><li>Correos corporativos @tunegocio.cl</li><li>Conexión con tu ficha de Google</li></ul>
+                </div>
+                <div class="svc-flow-box">
+                  <h4>Cómo lo vive tu cliente</h4>
+                  <ol class="svc-flow"><li><span>1</span>Conoce tu negocio, tus servicios y tu equipo</li><li><span>2</span>Elige el día y la hora que le acomodan</li><li><span>3</span>La reserva te llega completa, sin preguntar nada</li></ol>
+                </div>
+              </div>
+              <div class="svc-foot">
+                <div class="svc-price"><span class="svc-price-label">Precio de lanzamiento</span><span class="svc-price-row"><s>$420.000</s><strong>$252.000</strong><span class="off">-40%</span></span></div>
+                <a href="#" class="btn btn-accent" data-wa="Hola Accelerator, quiero saber más de la Web Corporativa.">Me interesa este servicio</a>
+              </div>
+            </div>
+            <div class="svc-panel" id="svc-ecommerce" role="tabpanel" aria-labelledby="tab-ecommerce" hidden>
+              <span class="svc-kicker">Para vender a escala</span>
+              <h3>E-commerce Full</h3>
+              <p class="svc-lead">Tu tienda online completa: el cliente compra y paga con tarjeta, el stock se controla solo y tú administras todo desde tu propio panel.</p>
+              <div class="svc-cols">
+                <div>
+                  <h4>Para quién es</h4>
+                  <p>Emprendedores con más volumen de ventas que quieren cobrar online, sin pagar arriendo mensual ni comisiones a una plataforma.</p>
+                  <h4>Qué incluye</h4>
+                  <ul class="check-list"><li>Pago con tarjeta vía Webpay o Mercado Pago</li><li>Control de stock</li><li>Panel autoadministrable para tus productos y precios</li><li>El dinero llega directo a tu cuenta</li><li>Sin comisiones de plataforma</li></ul>
+                </div>
+                <div class="svc-flow-box">
+                  <h4>Cómo lo vive tu cliente</h4>
+                  <ol class="svc-flow"><li><span>1</span>Elige sus productos en tu tienda</li><li><span>2</span>Paga con tarjeta de forma segura</li><li><span>3</span>Tú recibes el pedido y el pago, y el stock se actualiza</li></ol>
+                </div>
+              </div>
+              <div class="svc-foot">
+                <div class="svc-price"><span class="svc-price-label">Precio de lanzamiento</span><span class="svc-price-row"><s>$690.000</s><strong><small>Desde</small> $414.000</strong><span class="off">-40%</span></span></div>
+                <a href="#" class="btn btn-accent" data-wa="Hola Accelerator, quiero saber más del E-commerce Full.">Me interesa este servicio</a>
+              </div>
+            </div>
+            <div class="svc-panel" id="svc-redes" role="tabpanel" aria-labelledby="tab-redes" hidden>
+              <span class="svc-kicker">Solo 2 cupos disponibles</span>
+              <h3>Gestión de redes</h3>
+              <p class="svc-lead">Nos hacemos cargo de tu Instagram para que tus redes y tu web trabajen juntas: tus seguidores llegan a tu web y tu web convierte esas visitas en clientes.</p>
+              <div class="svc-cols">
+                <div>
+                  <h4>Para quién es</h4>
+                  <p>Negocios que saben que deben estar en redes, pero no tienen tiempo para crear contenido ni responder con constancia.</p>
+                  <h4>Qué incluye</h4>
+                  <ul class="check-list"><li>Planificación de tu contenido</li><li>Publicaciones con textos pensados para vender</li><li>Imagen coherente con tu marca y tu web</li><li>Redes conectadas a tu web y tu WhatsApp</li></ul>
+                </div>
+                <div class="svc-flow-box">
+                  <h4>Cómo lo vive tu cliente</h4>
+                  <ol class="svc-flow"><li><span>1</span>Te descubre en Instagram</li><li><span>2</span>Ve un perfil profesional y confiable</li><li><span>3</span>Llega a tu web y te contacta</li></ol>
+                </div>
+              </div>
+              <div class="svc-foot">
+                <div class="svc-price"><span class="svc-price-label">Precio</span><span class="svc-price-row"><strong class="svc-ask">A convenir</strong></span></div>
+                <a href="#" class="btn btn-accent" data-wa="Hola Accelerator, quiero consultar un cupo de gestión de redes sociales.">Me interesa este servicio</a>
+              </div>
+            </div>
+            <div class="svc-panel" id="svc-mantencion" role="tabpanel" aria-labelledby="tab-mantencion" hidden>
+              <span class="svc-kicker">Opcional</span>
+              <h3>Mantención mensual</h3>
+              <p class="svc-lead">Nos encargamos de todo lo técnico para que tu web siga rápida, segura y actualizada. Tú solo te preocupas de atender a tus clientes.</p>
+              <div class="svc-cols">
+                <div>
+                  <h4>Para quién es</h4>
+                  <p>Quienes prefieren no lidiar con hosting, certificados ni cambios técnicos, y quieren tener a alguien de confianza a cargo.</p>
+                  <h4>Qué incluye</h4>
+                  <ul class="check-list"><li>Hosting de tu web</li><li>Certificado de seguridad (SSL) siempre activo</li><li>Actualizaciones de contenido y precios</li><li>Soporte cuando lo necesites</li></ul>
+                </div>
+                <div class="svc-flow-box">
+                  <h4>Cómo lo vive tu cliente</h4>
+                  <ol class="svc-flow"><li><span>1</span>Visita tu web en cualquier momento</li><li><span>2</span>La encuentra rápida y segura</li><li><span>3</span>Ve tus precios y datos siempre al día</li></ol>
+                </div>
+              </div>
+              <div class="svc-foot">
+                <div class="svc-price"><span class="svc-price-label">Desde</span><span class="svc-price-row"><strong>$24.990</strong><small class="svc-mes">/mes</small></span><span class="svc-price-note">Landings $24.990 · Web Corporativa $34.990 · E-commerce $49.990</span></div>
+                <a href="#" class="btn btn-accent" data-wa="Hola Accelerator, quiero saber más de la mantención mensual.">Me interesa este servicio</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= INCLUYE ================= -->
+    <section class="section" id="incluye">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Incluido en todas las webs</span>
+          <h2>Lo que una web profesional debe tener, sin cobros extra</h2>
+        </div>
+        <div class="features">
+          <div class="feature">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></svg>
+            <h3>Diseño para celular</h3>
+            <p>La mayoría de tus clientes te visita desde el teléfono. Tu web se ve perfecta ahí primero.</p>
+          </div>
+          <div class="feature">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></svg>
+            <h3>Carga rápida</h3>
+            <p>Código propio y liviano. Una web lenta pierde clientes antes de que vean lo que ofreces.</p>
+          </div>
+          <div class="feature">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg>
+            <h3>Sitio seguro</h3>
+            <p>Certificado de seguridad (el candado del navegador) para que tus clientes confíen.</p>
+          </div>
+          <div class="feature">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3M8 11h6M11 8v6"/></svg>
+            <h3>Listo para Google</h3>
+            <p>Títulos, descripciones y estructura para que Google entienda qué haces y dónde estás.</p>
+          </div>
+          <div class="feature">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 11.5a8.5 8.5 0 0 1-12.6 7.4L3 21l2.1-5.3A8.5 8.5 0 1 1 21 11.5z"/></svg>
+            <h3>WhatsApp integrado</h3>
+            <p>Botones con mensajes ya escritos, para que el cliente te contacte con un solo toque.</p>
+          </div>
+          <div class="feature">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s7-6.5 7-12a7 7 0 0 0-14 0c0 5.5 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg>
+            <h3>Mapa y ubicación</h3>
+            <p>Conectada a tu ficha de Google Maps, con tus reseñas y cómo llegar.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= TRABAJOS ================= -->
+    <section class="section section-soft" id="trabajos">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Trabajos</span>
+          <h2>Proyectos que ya están funcionando</h2>
+          <p>Entra, pruébalos y mira cómo funcionaría tu propia web.</p>
+        </div>
+
+        <article class="case">
+          <div class="case-visual" aria-hidden="true">
+            <div class="case-browser">
+              <div class="browser-bar">
+                <span></span><span></span><span></span>
+                <div class="browser-url">islafungi.cl</div>
+              </div>
+              <div class="if-site">
+                <div class="if-nav"><i class="if-logo">Isla Fungi</i><i class="if-cart">🛒 2</i></div>
+                <div class="if-hero">
+                  <div>
+                    <span class="if-eyebrow">Hongos medicinales · Chile</span>
+                    <p class="if-title">Desembarca<br><em>en la isla</em><br>de los hongos.</p>
+                    <span class="if-btn">Ver productos</span>
+                  </div>
+                  <div class="if-sun"></div>
+                </div>
+                <div class="if-products">
+                  <div class="if-prod"><i></i><b>Melena de León</b><span>$15.000</span></div>
+                  <div class="if-prod"><i class="if-fire"></i><b>Cordyceps</b><span><s>$16.000</s> $13.000</span></div>
+                </div>
+              </div>
+            </div>
+            <div class="case-phone">
+              <div class="case-phone-screen">
+                <div class="wa-head"><span class="wa-avatar">IF</span><div><strong>Isla Fungi</strong><small>en línea</small></div></div>
+                <div class="wa-chat">
+                  <div class="bubble in"><b>¡Hola Isla Fungi! 🏝️</b>Quiero hacer un pedido:<br>• Melena de León x1<br>• Cordyceps x1<br><b>Total: $28.000</b><span class="time">18:20</span></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="case-copy">
+            <span class="case-tag">Landing Tienda · Proyecto propio</span>
+            <h3>Isla Fungi</h3>
+            <p>Tienda online de extractos de hongos, con identidad visual propia. El cliente arma su pedido en el carrito y le llega ordenado al WhatsApp de la tienda, listo para confirmar.</p>
+            <ul class="check-list">
+              <li>Catálogo con precios y ofertas destacadas</li>
+              <li>Carrito que calcula el total automáticamente</li>
+              <li>Pedido estructurado directo a WhatsApp</li>
+              <li>Diseño a medida, adaptado a celular</li>
+              <li>Dominio propio islafungi.cl</li>
+            </ul>
+            <div class="case-actions">
+              <a href="https://islafungi.cl" class="btn btn-navy" target="_blank" rel="noopener">
+                Ver sitio en vivo
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg>
+              </a>
+              <a href="#" class="btn btn-outline" data-wa="Hola Accelerator, vi Isla Fungi en su web y quiero una tienda así para mi negocio.">Quiero una tienda así</a>
+            </div>
+          </div>
+        </article>
+
+        <div class="case-next">
+          <div>
+            <strong>Tu negocio puede ser el próximo proyecto</strong>
+            <span>Te mostramos una muestra de cómo se vería tu web antes de que decidas.</span>
+          </div>
+          <a href="#" class="btn btn-accent" data-wa="Hola Accelerator, quiero que mi negocio sea su próximo proyecto. ¿Me muestran cómo se vería mi web?">Pedir mi muestra</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= PLANES ================= -->
+    <section class="section" id="planes">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Planes</span>
+          <h2>Precios claros, sin letra chica</h2>
+          <p>La web queda a tu nombre. Sin arriendos mensuales de plataformas y sin comisiones por cada venta.</p>
+          <div class="launch-note"><strong>Oferta de lanzamiento:</strong> 40% de descuento en todos los planes.</div>
+        </div>
+
+        <div class="plans">
+          <article class="plan">
+            <h3>Landing Express</h3>
+            <p class="plan-desc">Para empezar a recibir clientes desde Google y redes.</p>
+            <div class="plan-price"><span class="price-big"><s>$220.000</s></span><span class="price-deal"><span class="off">-40%</span>Con oferta: <strong>$132.000</strong></span><span class="price-save">Ahorras $88.000</span></div>
+            <ul class="check-list">
+              <li>Página de 1 sección enfocada en conversión</li>
+              <li>Servicios, horarios y ubicación en mapa</li>
+              <li>Botón directo a WhatsApp</li>
+              <li>Diseño adaptado a celular</li>
+            </ul>
+            <a href="#" class="btn btn-outline btn-block" data-wa="Hola Accelerator, me interesa el plan Landing Express con la oferta de lanzamiento ($132.000).">Me interesa</a>
+          </article>
+
+          <article class="plan">
+            <h3>Landing Tienda</h3>
+            <p class="plan-desc">Catálogo con carrito que te llega ordenado a WhatsApp.</p>
+            <div class="plan-price"><span class="price-big"><s>$350.000</s></span><span class="price-deal"><span class="off">-40%</span>Con oferta: <strong>$210.000</strong></span><span class="price-save">Ahorras $140.000</span></div>
+            <ul class="check-list">
+              <li>Todo lo de Landing Express</li>
+              <li>Catálogo de productos con fotos y precios</li>
+              <li>Carrito que calcula el total</li>
+              <li>Pedido estructurado directo a tu WhatsApp</li>
+            </ul>
+            <a href="#" class="btn btn-outline btn-block" data-wa="Hola Accelerator, me interesa el plan Landing Tienda con la oferta de lanzamiento ($210.000).">Me interesa</a>
+          </article>
+
+          <article class="plan plan-featured">
+            <span class="plan-badge">Más elegido</span>
+            <h3>Web Corporativa</h3>
+            <p class="plan-desc">Para negocios de servicios que quieren agenda automática.</p>
+            <div class="plan-price"><span class="price-big"><s>$420.000</s></span><span class="price-deal"><span class="off">-40%</span>Con oferta: <strong>$252.000</strong></span><span class="price-save">Ahorras $168.000</span></div>
+            <ul class="check-list">
+              <li>Sitio completo multi-sección</li>
+              <li>Agendamiento de horas 24/7</li>
+              <li>Formularios inteligentes</li>
+              <li>Correos corporativos @tunegocio.cl</li>
+            </ul>
+            <a href="#" class="btn btn-accent btn-block" data-wa="Hola Accelerator, me interesa el plan Web Corporativa con la oferta de lanzamiento ($252.000).">Me interesa</a>
+          </article>
+
+          <article class="plan">
+            <h3>E-commerce Full</h3>
+            <p class="plan-desc">Tienda online completa que cobra con tarjeta.</p>
+            <div class="plan-price"><span class="price-big"><small>Desde</small> <s>$690.000</s></span><span class="price-deal"><span class="off">-40%</span>Con oferta: <strong>$414.000</strong></span><span class="price-save">Ahorras $276.000</span></div>
+            <ul class="check-list">
+              <li>Pago con Webpay o Mercado Pago</li>
+              <li>Control de stock</li>
+              <li>Panel autoadministrable</li>
+              <li>Sin comisiones de plataforma</li>
+            </ul>
+            <a href="#" class="btn btn-outline btn-block" data-wa="Hola Accelerator, me interesa el plan E-commerce Full con la oferta de lanzamiento (desde $414.000).">Me interesa</a>
+          </article>
+        </div>
+
+        <div class="extras">
+          <div class="extra">
+            <h3>Mantención mensual opcional</h3>
+            <p>Hosting, certificado de seguridad y actualizaciones, para que no tengas que preocuparte de nada técnico.</p>
+            <ul class="extra-prices">
+              <li><span>Landings</span><strong>$24.990<small>/mes</small></strong></li>
+              <li><span>Web Corporativa</span><strong>$34.990<small>/mes</small></strong></li>
+              <li><span>E-commerce Full</span><strong>$49.990<small>/mes</small></strong></li>
+            </ul>
+          </div>
+          <div class="extra extra-highlight">
+            <span class="pill">Solo 2 cupos disponibles</span>
+            <h3>Gestión de redes sociales</h3>
+            <p>Nos hacemos cargo de tu Instagram para que tu web y tus redes trabajen juntas.</p>
+            <a href="#" class="btn btn-accent btn-sm" data-wa="Hola Accelerator, quiero saber más de la gestión de redes sociales.">Consultar cupo</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= PREGUNTAS ================= -->
+    <section class="section" id="preguntas">
+      <div class="container faq-wrap">
+        <div class="faq-intro">
+          <span class="eyebrow">Preguntas frecuentes</span>
+          <h2>Lo que nos preguntan antes de partir</h2>
+          <p>¿Tienes otra duda? Escríbenos y te respondemos directo, sin bots.</p>
+          <a href="#" class="btn btn-navy" data-wa="Hola Accelerator, tengo una pregunta sobre sus servicios.">Hacer una pregunta</a>
+        </div>
+        <div class="faq">
+          <details>
+            <summary>¿Tengo que pagar todos los meses para que mi web siga funcionando?</summary>
+            <p>No pagas arriendos de plataformas como Shopify o Wix. Lo único recurrente es el dominio .cl y el hosting, que puedes manejar tú o dejarnos a cargo con la mantención opcional.</p>
+          </details>
+          <details>
+            <summary>Ya tengo Instagram, ¿para qué necesito una web?</summary>
+            <p>Instagram te muestra a quienes ya te siguen. La web te muestra a quienes te buscan en Google ("cerca de mí", o tu servicio más tu comuna) y les permite agendar o pedir sin esperar tu respuesta.</p>
+          </details>
+          <details>
+            <summary>¿Cuánto se demora?</summary>
+            <p>Una landing queda lista en pocos días desde que nos envías tus datos y fotos. Una web corporativa o tienda completa toma un poco más según la cantidad de servicios o productos.</p>
+          </details>
+          <details>
+            <summary>¿Puedo cambiar precios o productos yo mismo?</summary>
+            <p>En el E-commerce Full tienes un panel para hacerlo tú. En los otros planes nos escribes y lo actualizamos; si tienes mantención mensual, esos cambios están incluidos.</p>
+          </details>
+          <details>
+            <summary>¿Cómo cobro con tarjeta?</summary>
+            <p>Abres tu cuenta de Webpay o Mercado Pago a nombre de tu negocio y nosotros la conectamos a tu tienda. El dinero llega directo a ti.</p>
+          </details>
+          <details>
+            <summary>¿La web queda a mi nombre?</summary>
+            <p>Sí. El dominio se registra a nombre de tu negocio y la web es tuya. No dependes de una plataforma que te cobre por seguir usándola.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CONTACTO ================= -->
+    <section class="section section-dark contact-section" id="contacto">
+      <div class="container contact">
+        <div class="contact-copy">
+          <span class="eyebrow eyebrow-dark">Contacto</span>
+          <h2>Te mostramos cómo se vería la web de tu negocio</h2>
+          <p>Cuéntanos de tu negocio y te respondemos con una propuesta. Sin compromiso.</p>
+
+          <div class="contact-cards">
+            <a href="#" class="contact-card" data-wa="Hola Accelerator, quiero cotizar una web.">
+              <span class="cc-icon cc-wa">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 11.5a8.5 8.5 0 0 1-12.6 7.4L3 21l2.1-5.3A8.5 8.5 0 1 1 21 11.5z"/></svg>
+              </span>
+              <span><small>WhatsApp</small><strong data-contact="phone"></strong></span>
+            </a>
+            <a href="#" class="contact-card" data-contact-link="email">
+              <span class="cc-icon">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>
+              </span>
+              <span><small>Correo</small><strong data-contact="email"></strong></span>
+            </a>
+            <a href="#" class="contact-card" data-contact-link="instagram" target="_blank" rel="noopener">
+              <span class="cc-icon cc-ig">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".6"/></svg>
+              </span>
+              <span><small>Instagram</small><strong data-contact="instagram"></strong></span>
+            </a>
+          </div>
+        </div>
+
+        <form class="contact-form" id="contactForm" novalidate>
+          <h3>Pide tu propuesta</h3>
+          <p class="form-sub">Te llega directo a nuestro WhatsApp.</p>
+          <label>
+            <span>Tu nombre</span>
+            <input type="text" name="nombre" autocomplete="name" required />
+          </label>
+          <label>
+            <span>Nombre del negocio</span>
+            <input type="text" name="negocio" autocomplete="organization" required />
+          </label>
+          <div class="form-row">
+            <label>
+              <span>Tipo de negocio</span>
+              <select name="tipo">
+                <option>Negocio de servicios</option>
+                <option>Emprendimiento con productos</option>
+                <option>No estoy seguro</option>
+              </select>
+            </label>
+            <label>
+              <span>Comuna</span>
+              <input type="text" name="comuna" />
+            </label>
+          </div>
+          <label>
+            <span>Plan de interés</span>
+            <select name="plan">
+              <option>Aún no sé, quiero asesoría</option>
+              <option>Landing Express</option>
+              <option>Landing Tienda</option>
+              <option>Web Corporativa</option>
+              <option>E-commerce Full</option>
+            </select>
+          </label>
+          <p class="form-error" id="formError" role="alert" hidden>Completa tu nombre y el nombre del negocio.</p>
+          <button type="submit" class="btn btn-accent btn-lg btn-block">
+            Enviar por WhatsApp
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="footer">
+    <div class="container footer-top">
+      <div class="footer-brand">
+        <img src="/images/logo-accelerator.png" alt="Accelerator" width="1093" height="322" loading="lazy" />
+        <p>Páginas web y tiendas online automatizadas para negocios de servicios y emprendedores en Chile.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Navegación</h4>
+        <a href="#servicios">Servicios</a>
+        <a href="#trabajos">Trabajos</a>
+        <a href="#planes">Planes</a>
+        <a href="#preguntas">Preguntas</a>
+      </div>
+      <div class="footer-col">
+        <h4>Planes</h4>
+        <a href="#planes">Landing Express</a>
+        <a href="#planes">Landing Tienda</a>
+        <a href="#planes">Web Corporativa</a>
+        <a href="#planes">E-commerce Full</a>
+      </div>
+      <div class="footer-col">
+        <h4>Contacto</h4>
+        <a href="#" data-wa="Hola Accelerator, quiero más información." data-contact="phone"></a>
+        <a href="#" data-contact-link="email" data-contact="email"></a>
+        <a href="#" data-contact-link="instagram" data-contact="instagram" target="_blank" rel="noopener"></a>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>© <span id="year"></span> Accelerator — Desarrollo e Infraestructura Digital</p>
+      <p>Hecho en Chile</p>
+    </div>
+  </footer>
+
+  <!-- Botón flotante WhatsApp -->
+  <a href="#" class="wa-float" aria-label="Escríbenos por WhatsApp" data-wa="Hola Accelerator, vengo desde su web y quiero más información.">
+    <svg viewBox="0 0 24 24" width="28" height="28" fill="currentColor" aria-hidden="true"><path d="M12 0C5.4 0 0 5.4 0 12c0 2.1.5 4.1 1.6 5.9L0 24l6.2-1.6c1.8 1 3.8 1.4 5.8 1.4 6.6 0 12-5.4 12-12S18.6 0 12 0zm0 22c-1.8 0-3.6-.5-5.2-1.4l-.4-.2-3.7 1 1-3.6-.2-.4C2.5 15.8 2 13.9 2 12 2 6.5 6.5 2 12 2s10 4.5 10 10-4.5 10-10 10zm5.5-7.6c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-1 1.2-.2.2-.4.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.5-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-1-2.3c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5 2.5 1 3 .8 3.6.7.6-.1 1.8-.7 2-1.4.3-.7.3-1.3.2-1.4-.1-.1-.3-.2-.6-.3z"/></svg>
+  </a>
+
+  <script src="/script.js"></script>
+</body>
+</html>
